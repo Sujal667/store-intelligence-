@@ -3,8 +3,7 @@ version: "1"
 databases:
   - name: store-intelligence-db
     plan: free
-    databaseName: store_intelligence
-    user: postgres
+    databaseName: store_intelligenc
 
 envVarGroups:
   - name: store-intelligence-shared
