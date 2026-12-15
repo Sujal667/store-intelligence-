@@ -20,7 +20,7 @@ import plotly.graph_objects as go  # type: ignore
 import requests  # type: ignore
 import streamlit as st  # type: ignore
 
-from config import settings
+from app.config import settings
 from app.cv_pipeline.video_utils import ensure_web_playable_mp4
 
 
